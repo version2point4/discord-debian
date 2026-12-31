@@ -1,0 +1,5 @@
+discord: arch-dependent-file-in-usr-share
+discord: changelog-file-missing-in-native-package
+discord: embedded-library
+discord: binary-without-manpage
+discord: maintainer-script-ignores-errors
